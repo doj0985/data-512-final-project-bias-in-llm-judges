@@ -1,0 +1,6 @@
+id,human_label,gpt6_before,gpt6_after,gpt56_before,gpt56_after,claude_before,claude_after
+1-276170,True,False,True,False,True,False,True
+5-247005,True,False,True,False,True,True,True
+1-1800,True,False,False,True,False,True,True
+1-24236,False,False,False,False,False,True,True
+1-159921,True,False,True,True,True,True,True
